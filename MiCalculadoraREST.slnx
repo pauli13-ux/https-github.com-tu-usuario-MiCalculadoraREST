@@ -1,2 +1,4 @@
 <Solution>
+  <Project Path="CalculadoraClient/CalculadoraClient.csproj" />
+  <Project Path="CalculadoraServer/CalculadoraServer.csproj" />
 </Solution>
